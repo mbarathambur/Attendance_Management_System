@@ -1,0 +1,46 @@
+ATTENDANCE MANAGEMENT SYSTEM
+
+SETUP INSTRUCTIONS
+
+1. Install Node.js
+
+2. Install MySQL
+
+3. Create Database
+
+Run:
+attendance_management.sql
+
+4. Backend Setup
+
+Open Terminal
+
+cd attendance-backend
+
+npm install
+
+npm start
+
+Backend runs on:
+http://localhost:5000
+
+5. Frontend Setup
+
+Open Terminal
+
+cd attendance-management-system
+
+npm install
+
+npm run dev
+
+Frontend runs on:
+http://localhost:5173
+
+6. Login
+
+Username:
+admin
+
+Password:
+admin123
